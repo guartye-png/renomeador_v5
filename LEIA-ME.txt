@@ -1,0 +1,39 @@
+RENOMEADOR DE ARQUIVOS v5.0 - Andre Luiz No 10439
+
+COMO RODAR:
+  python3 renomeador_v5.py
+  OU: ./iniciar.sh
+
+REQUISITOS:
+  Apenas Python 3.8+ com Tkinter (padrao)
+  Nobara/Fedora: sudo dnf install python3-tkinter
+
+OPERACOES:
+  Aba Basico:
+    - Prefixo / Sufixo
+    - Numeracao sequencial (foto_001, 002...)
+    - Substituir texto
+
+  Aba Texto:
+    - Alterar caixa (minusculo / MAIUSCULO / Title / camelCase)
+    - Tratar espacos (underline / hifen / remover)
+    - Inserir texto (inicio / fim / posicao N)
+
+  Aba Formato:
+    - Alterar extensao (.jpeg -> .jpg)
+    - Adicionar data ao nome
+    - Remover caracteres
+
+  Aba Avancado:
+    - Expressao regular (Regex)
+    - Renomear por lista .txt
+    - Desfazer ultima operacao
+
+COMO USAR:
+  1. Clique em Abrir para selecionar a pasta
+  2. Clique em Carregar para listar os arquivos
+  3. Escolha uma operacao e clique em Aplicar
+  4. Confira a PREVIA antes e depois
+  5. Clique em CONFIRMAR E RENOMEAR
+
+LOG salvo em: ~/renomeador_log.json
